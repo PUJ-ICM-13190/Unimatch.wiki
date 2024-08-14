@@ -4,6 +4,7 @@
 ______
 
 * Nicolás Camacho:
+Mas risa que persona, adicto a Beiked, al helado de galleta y al chisme. Fan #1 de mi perrita, fluidez 100% en spanglish, a veces con delirio de cantante de karaoke, siempre experto en hablar de pendejadas relevantes.
 ______
 
 * Esteban Altamiranda 
