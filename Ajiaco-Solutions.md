@@ -18,7 +18,8 @@ ______
 
 * María Daniela Moreno:
 Estudiante de ingeniería de sistemas en sexto semestre. Me gusta la repostería y ver series, de vez en cuando hacer ejercicio. Fan de gastarme la plata en conciertos.
-![0f811399-5148-4c3e-b300-c786033b875a](https://github.com/user-attachments/assets/8fd31569-45eb-4f31-8f38-a840c0a57f1c)
+<img src="https://github.com/user-attachments/assets/8fd31569-45eb-4f31-8f38-a840c0a57f1c" alt="Descripción de la imagen" width="300"/>
+
 ______
 ## Diagrama de clases
 ![IMG_1021](https://github.com/user-attachments/assets/6a655524-bee1-4717-ae90-ae11e644cda1)
