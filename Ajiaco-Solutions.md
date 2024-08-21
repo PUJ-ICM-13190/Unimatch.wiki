@@ -9,7 +9,7 @@ ______
 * Nicolás Camacho:
 Mas risa que persona, adicto a Beiked, al helado de galleta y al chisme. Fan #1 de mi perrita, fluidez 100% en spanglish, a veces con delirio de cantante de karaoke, siempre experto en hablar de pendejadas relevantes.
 
-![B11864D1-E27A-4338-83BF-0EBCA71072C8](https://github.com/user-attachments/assets/ef8889b8-4d94-422c-89e7-62a4a47d88f8)
+<img src="(https://github.com/user-attachments/assets/ef8889b8-4d94-422c-89e7-62a4a47d88f8" alt="IMG" width="300"/>
 
 ______
 
