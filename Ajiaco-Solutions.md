@@ -11,10 +11,10 @@ Mas risa que persona, adicto a Beiked, al helado de galleta y al chisme. Fan #1 
 ______
 
 * Esteban Altamiranda 
+Futuro ingeniero de sistemas muy poco profesionalisado amante de la crema de pollo, jugador profesional de nada, le encanta la musica pop, rock, y diomedes dias, no se hablar casi casi nada.
+
+<img src="https://github.com/user-attachments/assets/d56888b3-25db-4fde-810f-f81b016b1622" alt="IMG" width="300"/>
 ______
-
-
-
 * Jeronimo Venegas 
 ______
 
