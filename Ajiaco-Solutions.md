@@ -1,7 +1,9 @@
 ### Proyecto: Unimatch
 ## Integrantes:
 * Natalia Echeverry: 
-Estudiante de Ingenieria de sistemas de sexto semestre. Me gusta mucho bailar, en especial los generos urbanos, también me gusta leer y escuchar música. En mis tiempos libres me gusta estar con mis amigos y familia. 
+Estudiante de Ingeniería de sistemas de sexto semestre. Me gusta mucho bailar, en especial los generos urbanos, también me gusta leer y escuchar música. En mis tiempos libres me gusta viajar, dibujar y estar con mis amigos y familia. 
+<img src="https://github.com/user-attachments/assets/52933fbf-2655-42a8-a7ec-c1e3c8090dbc" width="200" alt="Description of your image">
+
 ______
 
 * Nicolás Camacho:
@@ -10,6 +12,8 @@ ______
 
 * Esteban Altamiranda 
 ______
+
+
 
 * Jeronimo Venegas 
 ______
