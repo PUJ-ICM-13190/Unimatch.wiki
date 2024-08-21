@@ -16,7 +16,7 @@ ______
 
 * Luis Gutiérrez:
 Estudiante de ingeniería de sistemas en quinto semestre. Me gusta leer, tocar guitarra y practicar deportes. Siempre pensando en algo nuevo para hacer. Fanático de los gatos y la pasta.
-![IMG](https://github.com/user-attachments/assets/2cc703cc-5130-4091-a63d-06e89300d8db)
+<img src="https://github.com/user-attachments/assets/2cc703cc-5130-4091-a63d-06e89300d8db" alt="IMG" width="300"/>
 
 ______
 
