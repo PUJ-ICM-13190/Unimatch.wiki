@@ -23,7 +23,7 @@ ______
 * Jeronimo Venegas 
 Estudiante de ingeniería de sistema en sexto semestre. Me gusta pintar, el senderismo, practicar deportes y la fotografía. Fan de las mascotas y series de supervivencia.
 
-![IMG](https://github.com/user-attachments/assets/2199e132-0520-4376-9b61-3bd0752c7924)
+<img src="https://github.com/user-attachments/assets/2199e132-0520-4376-9b61-3bd0752c7924" alt="IMG" width="300"/>
 ______
 
 * Luis Gutiérrez:
