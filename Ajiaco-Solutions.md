@@ -21,6 +21,7 @@ Futuro ingeniero de sistemas muy poco profesionalisado amante de la crema de pol
 ______
 
 * Jeronimo Venegas 
+Estudiante de ingenieria de sistema en sexto semestre. Me gusta pintar, el senderismo, practicar deportes y la fotografía. Fan de las mascotas y series de supervivencia.
 ______
 
 * Luis Gutiérrez:
