@@ -40,5 +40,8 @@ ______
 ## Diagrama de clases
 ![IMG_1021](https://github.com/user-attachments/assets/6a655524-bee1-4717-ae90-ae11e644cda1)
 
+## Mockups
+https://app.visily.ai/projects/062920fb-35a8-4427-b5b6-b1824a9884ff/boards/1252853
 
-
+## Implementación Primera Entrega
+disponible en la MASTER branch
